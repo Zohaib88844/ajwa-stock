@@ -3,17 +3,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ajwa Traders stock list</title>
 <style>
-body { margin: 0; padding: 16px; font: 16px/1.4 "Segoe UI", system-ui, sans-serif; color: #1a1a2e; background: #fff; }
-h1 { font-size: 20px; margin: 0 0 4px; }
-.updated { color: #555; font-size: 13px; margin-bottom: 12px; }
-table { width: 100%; border-collapse: collapse; }
-th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #d0d6de; }
-th { font-size: 13px; color: #444; }
-.num { text-align: right; font-variant-numeric: tabular-nums; }
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font:16px/1.4 "Segoe UI",system-ui,sans-serif;color:#1a1a2e;background:#fff}
+h1{font-size:20px;margin:0 0 4px}
+.note{color:#555;font-size:13px;margin:0 0 12px}
+.search{display:block;width:100%;max-width:400px;margin:0 0 10px;padding:7px 10px;border:1px solid #c0c8d4;border-radius:6px;font:inherit}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tab{padding:6px 14px;border:1px solid #c0c8d4;border-radius:6px;background:#f4f7fb;cursor:pointer;font:inherit}
+.tab.active{background:#1a1a2e;color:#fff;border-color:#1a1a2e}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid #d0d6de}
+th{font-size:13px;color:#444}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.co{color:#555;font-size:13px}
+details summary{cursor:pointer;padding:8px 6px;font-weight:600;border-bottom:1px solid #d0d6de;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] summary{border-bottom:2px solid #1a1a2e}
+details{margin-bottom:8px;border:1px solid #d0d6de;border-radius:6px;overflow:hidden}
+details table{margin:0}
 </style></head>
 <body>
 <h1>Ajwa Traders: items in stock</h1>
-<div class="updated">Last updated 01 Dec 2026, 07:48. Prices are retail prices.</div>
-<table><thead><tr><th>Item</th><th class="num">Retail price</th><th class="num">In stock</th></tr></thead>
-<tbody><tr><td>BIT GOOT 30W</td><td class='num'>50.40</td><td class='num'>4,898</td></tr><tr><td>BIT GOOT 40W</td><td class='num'>79.80</td><td class='num'>3,399</td></tr><tr><td>BIT GOOT 60W</td><td class='num'>99.75</td><td class='num'>1,899</td></tr><tr><td>BIT TGK 30W</td><td class='num'>116.39</td><td class='num'>1,898</td></tr><tr><td>BIT TGK 40W</td><td class='num'>134.40</td><td class='num'>1,398</td></tr><tr><td>INIFINIX X650</td><td class='num'>1.00</td><td class='num'>27</td></tr><tr><td>INIFINIX ZERO 8</td><td class='num'>10,476.00</td><td class='num'>4</td></tr><tr><td>IPHONE 12</td><td class='num'>11,000.00</td><td class='num'>1</td></tr><tr><td>IPHONE 14PROMAX</td><td class='num'>18,900.00</td><td class='num'>11</td></tr><tr><td>IPHONE X</td><td class='num'>18,190.00</td><td class='num'>41</td></tr><tr><td>KADA 1502DS</td><td class='num'>7,095.00</td><td class='num'>63</td></tr><tr><td>Lamp Kada UV</td><td class='num'>840.00</td><td class='num'>13</td></tr><tr><td>NOTE 20</td><td class='num'>1,770.00</td><td class='num'>16</td></tr><tr><td>NOTE 20</td><td class='num'>1,970.00</td><td class='num'>17</td></tr><tr><td>OPPO A15</td><td class='num'>2,040.00</td><td class='num'>9</td></tr><tr><td>OPPO A18</td><td class='num'>1,325.00</td><td class='num'>12</td></tr><tr><td>OPPO A37</td><td class='num'>943.00</td><td class='num'>50</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>71</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>22</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>32</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>42</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>52</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>62</td></tr><tr><td>OPPO A83</td><td class='num'>1,750.00</td><td class='num'>25</td></tr><tr><td>OPPO A96</td><td class='num'>2,550.00</td><td class='num'>100</td></tr><tr><td>OPPO F1S</td><td class='num'>1,012.51</td><td class='num'>152</td></tr><tr><td>Oppo A18</td><td class='num'>0.00</td><td class='num'>9</td></tr><tr><td>Oppo A37</td><td class='num'>1,650.00</td><td class='num'>2</td></tr><tr><td>Oppo C53</td><td class='num'>1,785.00</td><td class='num'>79</td></tr><tr><td>Oppo F3</td><td class='num'>1,320.00</td><td class='num'>280</td></tr><tr><td>Oppo F3</td><td class='num'>1,430.00</td><td class='num'>89</td></tr><tr><td>Oppo F7</td><td class='num'>0.00</td><td class='num'>1</td></tr><tr><td>Oppp A1k</td><td class='num'>0.00</td><td class='num'>4</td></tr><tr><td>REALME C67</td><td class='num'>1,477.32</td><td class='num'>1</td></tr><tr><td>SAMSUNG S22</td><td class='num'>15,000.00</td><td class='num'>1</td></tr><tr><td>SAMSUNG S25 ULTRA</td><td class='num'>24,000.00</td><td class='num'>1</td></tr><tr><td>Strip Huawei P9</td><td class='num'>152.25</td><td class='num'>39</td></tr><tr><td>VIVO Y15</td><td class='num'>1,200.00</td><td class='num'>34</td></tr><tr><td>Vivo Y15</td><td class='num'>0.00</td><td class='num'>6</td></tr><tr><td>Y20</td><td class='num'>1,650.00</td><td class='num'>98</td></tr><tr><td>Y20</td><td class='num'>1,540.00</td><td class='num'>238</td></tr><tr><td>Y20</td><td class='num'>1,608.85</td><td class='num'>139</td></tr><tr><td>Y20</td><td class='num'>1,610.00</td><td class='num'>89</td></tr><tr><td>Y20s</td><td class='num'>1.00</td><td class='num'>11</td></tr><tr><td>Y30</td><td class='num'>0.00</td><td class='num'>10</td></tr><tr><td>bit TGK 60W</td><td class='num'>150.15</td><td class='num'>898</td></tr></tbody></table>
+<p class="note">Last updated 02 Dec 2026, 20:18. Prices are retail prices.</p>
+<input class="search" type="search" placeholder="Search items…" oninput="filterRows(this.value)">
+
+<div id='tab-all' class='tab-panel'><table><thead><tr><th>Item</th><th class='num'>Retail price</th><th class='num'>In stock</th></tr></thead><tbody><tr><td>BIT GOOT 30W</td><td class='num'>50.40</td><td class='num'>4,898</td></tr><tr><td>BIT GOOT 40W</td><td class='num'>79.80</td><td class='num'>3,399</td></tr><tr><td>BIT GOOT 60W</td><td class='num'>99.75</td><td class='num'>1,899</td></tr><tr><td>BIT TGK 30W</td><td class='num'>116.39</td><td class='num'>1,898</td></tr><tr><td>BIT TGK 40W</td><td class='num'>134.40</td><td class='num'>1,398</td></tr><tr><td>INIFINIX X650</td><td class='num'>1.00</td><td class='num'>27</td></tr><tr><td>INIFINIX ZERO 8</td><td class='num'>10,476.00</td><td class='num'>4</td></tr><tr><td>IPHONE 12</td><td class='num'>11,000.00</td><td class='num'>1</td></tr><tr><td>IPHONE 14PROMAX</td><td class='num'>18,900.00</td><td class='num'>11</td></tr><tr><td>IPHONE X</td><td class='num'>18,190.00</td><td class='num'>41</td></tr><tr><td>KADA 1502DS</td><td class='num'>7,095.00</td><td class='num'>63</td></tr><tr><td>Lamp Kada UV</td><td class='num'>840.00</td><td class='num'>13</td></tr><tr><td>NOTE 20</td><td class='num'>1,770.00</td><td class='num'>16</td></tr><tr><td>NOTE 20</td><td class='num'>1,970.00</td><td class='num'>17</td></tr><tr><td>OPPO A15</td><td class='num'>2,040.00</td><td class='num'>9</td></tr><tr><td>OPPO A18</td><td class='num'>1,325.00</td><td class='num'>12</td></tr><tr><td>OPPO A37</td><td class='num'>943.00</td><td class='num'>50</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>71</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>22</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>32</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>42</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>52</td></tr><tr><td>OPPO A37</td><td class='num'>1,800.00</td><td class='num'>62</td></tr><tr><td>OPPO A83</td><td class='num'>1,750.00</td><td class='num'>25</td></tr><tr><td>OPPO A96</td><td class='num'>2,550.00</td><td class='num'>100</td></tr><tr><td>OPPO F1S</td><td class='num'>1,012.51</td><td class='num'>152</td></tr><tr><td>Oppo A18</td><td class='num'>—</td><td class='num'>9</td></tr><tr><td>Oppo A37</td><td class='num'>1,650.00</td><td class='num'>2</td></tr><tr><td>Oppo C53</td><td class='num'>1,785.00</td><td class='num'>79</td></tr><tr><td>Oppo F3</td><td class='num'>1,320.00</td><td class='num'>280</td></tr><tr><td>Oppo F3</td><td class='num'>1,430.00</td><td class='num'>89</td></tr><tr><td>Oppo F7</td><td class='num'>—</td><td class='num'>1</td></tr><tr><td>Oppp A1k</td><td class='num'>—</td><td class='num'>4</td></tr><tr><td>REALME C67</td><td class='num'>1,477.32</td><td class='num'>1</td></tr><tr><td>SAMSUNG S22</td><td class='num'>15,000.00</td><td class='num'>1</td></tr><tr><td>SAMSUNG S25 ULTRA</td><td class='num'>24,000.00</td><td class='num'>1</td></tr><tr><td>Strip Huawei P9</td><td class='num'>152.25</td><td class='num'>39</td></tr><tr><td>VIVO Y15</td><td class='num'>1,200.00</td><td class='num'>34</td></tr><tr><td>Vivo Y15</td><td class='num'>—</td><td class='num'>6</td></tr><tr><td>Y20</td><td class='num'>1,650.00</td><td class='num'>98</td></tr><tr><td>Y20</td><td class='num'>1,540.00</td><td class='num'>238</td></tr><tr><td>Y20</td><td class='num'>1,608.85</td><td class='num'>139</td></tr><tr><td>Y20</td><td class='num'>1,610.00</td><td class='num'>89</td></tr><tr><td>Y20s</td><td class='num'>1.00</td><td class='num'>11</td></tr><tr><td>Y30</td><td class='num'>—</td><td class='num'>10</td></tr><tr><td>bit TGK 60W</td><td class='num'>150.15</td><td class='num'>898</td></tr></tbody></table></div>
+
+<script>
+function showTab(id,btn){
+  document.querySelectorAll('.tab-panel').forEach(p=>p.hidden=true);
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).hidden=false;
+  btn.classList.add('active');
+}
+function filterRows(q){
+  q=q.toLowerCase();
+  document.querySelectorAll('tbody tr').forEach(tr=>{
+    tr.hidden=q&&!tr.textContent.toLowerCase().includes(q);
+  });
+}
+</script>
 </body></html>
